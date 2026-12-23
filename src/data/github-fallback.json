@@ -1,0 +1,62 @@
+{
+  "profile": {
+    "login": "theaeltra",
+    "name": "Dhia Dhaifullah",
+    "avatar_url": "https://avatars.githubusercontent.com/u/97957382?v=4",
+    "html_url": "https://github.com/theaeltra",
+    "public_repos": 3,
+    "followers": 15
+  },
+  "repos": [
+    {
+      "id": 1505990947,
+      "name": "Zetilace-Gallery",
+      "description": null,
+      "html_url": "https://github.com/theaeltra/Zetilace-Gallery",
+      "homepage": null,
+      "language": "Slint",
+      "topics": [],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-22T08:19:50Z"
+    },
+    {
+      "id": 1503534465,
+      "name": "Zetilace-Sieve",
+      "description": null,
+      "html_url": "https://github.com/theaeltra/Zetilace-Sieve",
+      "homepage": "https://zetilace-sieve.vercel.app/",
+      "language": "TypeScript",
+      "topics": [
+        "monorepo",
+        "nodejs",
+        "npm",
+        "npm-module",
+        "npm-package",
+        "npm-packages"
+      ],
+      "stargazers_count": 2,
+      "forks_count": 1,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-21T12:16:33Z"
+    },
+    {
+      "id": 1503736604,
+      "name": "ZetilaceSieve-Documentation",
+      "description": null,
+      "html_url": "https://github.com/theaeltra/ZetilaceSieve-Documentation",
+      "homepage": "https://zetilace-sieve.vercel.app",
+      "language": "TypeScript",
+      "topics": [],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-19T23:50:44Z"
+    }
+  ],
+  "capturedAt": "2026-12-23T14:43:13.398Z"
+}

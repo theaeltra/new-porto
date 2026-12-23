@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "title": "Dhia Dhaifullah — Fullstack Developer, IT Support & Network Engineer",
+    "titleTemplate": "%s · Dhia Dhaifullah",
+    "description": "Portofolio Dhia Dhaifullah, Fullstack Developer dan IT Support & Network Engineer di Makassar. Rekayasa perangkat lunak, AI terapan (RAG), jaringan komputer, dan repositori publik GitHub.",
+    "jobTitle": "Fullstack Developer · IT Support & Network Engineer"
+  },
+  "a11y": {
+    "skipToContent": "Langsung ke konten utama",
+    "primaryNav": "Navigasi utama",
+    "footerNav": "Navigasi footer",
+    "externalLink": "Membuka tautan eksternal di tab baru",
+    "closeDialog": "Tutup dialog"
+  },
+  "locales": {
+    "id": "Bahasa Indonesia",
+    "en": "English",
+    "zh": "中文",
+    "ja": "日本語",
+    "short": {
+      "id": "ID",
+      "en": "EN",
+      "zh": "中文",
+      "ja": "日本語"
+    }
+  },
+  "nav": {
+    "work": "Karya",
+    "repos": "Repositori",
+    "experience": "Pengalaman",
+    "skills": "Keahlian",
+    "contact": "Kontak",
+    "themeToLight": "Aktifkan mode terang",
+    "themeToDark": "Aktifkan mode gelap",
+    "languageLabel": "Pilih bahasa",
+    "openMenu": "Buka menu navigasi",
+    "closeMenu": "Tutup menu navigasi",
+    "menuTitle": "Navigasi",
+    "commandPalette": "Buka palet perintah",
+    "commandShortcut": "Ctrl K"
+  },
+  "hero": {
+    "eyebrow": "Portofolio · Makassar, Indonesia",
+    "headlineTop": "Membangun perangkat lunak yang terukur,",
+    "headlineBottom": "dari antarmuka hingga infrastruktur.",
+    "summary": "Lulusan Teknik Informatika dengan pengalaman sebagai Fullstack Developer dan IT Support. Terbiasa menangani alur kerja teknis end-to-end—dari pengembangan aplikasi mobile dan web hingga troubleshooting jaringan, operasi TI harian, dan penerapan AI terapan.",
+    "roles": [
+      "Fullstack Developer",
+      "IT Support & Network Engineer",
+      "Applied AI Enthusiast"
+    ],
+    "ctaPrimary": "Lihat karya",
+    "ctaSecondary": "Unduh CV",
+    "ctaTertiary": "Hubungi saya",
+    "rolesLabel": "Peran",
+    "metaLocationLabel": "Lokasi",
+    "metaLocation": "Makassar, Indonesia",
+    "metaFocusLabel": "Fokus",
+    "metaFocus": "Rekayasa perangkat lunak, AI terapan, dan infrastruktur TI",
+    "metaGithubLabel": "GitHub",
+    "metaGithub": "@theaeltra",
+    "scrollHint": "Gulir untuk menjelajah"
+  },
+  "featured": {
+    "index": "01",
+    "title": "Karya pilihan",
+    "subtitle": "Tiga studi kasus yang merangkum pekerjaan produk, operasional, dan riset terapan.",
+    "viewCase": "Baca studi kasus",
+    "items": {
+      "saku-sultan": {
+        "title": "Saku Sultan Mobile Platform",
+        "organization": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "role": "Fullstack Developer",
+        "period": "2025–2026",
+        "summary": "Pengembangan aplikasi Android dan iOS secara end-to-end, mulai dari desain UI/UX, frontend, dan arsitektur backend hingga integrasi payment gateway dan publikasi ke app store.",
+        "context": "Saku Sultan dikembangkan oleh PT. Ide Kreatif Asia sebagai produk startup. Peran saya mencakup keseluruhan siklus pengembangan aplikasi mobile, dengan perhatian pada keandalan transaksi dan kelancaran rilis ke Google Play Store serta Apple App Store.",
+        "approach": [
+          "Merancang dan membangun aplikasi Android dan iOS end-to-end, mencakup desain UI/UX, frontend, dan arsitektur backend.",
+          "Mengintegrasikan API payment gateway yang aman untuk mendukung transaksi pengguna bervolume tinggi secara stabil.",
+          "Melakukan pengujian menyeluruh, debugging, dan pemeliharaan berkelanjutan demi performa aplikasi yang optimal.",
+          "Mengelola alur DevOps berupa pipeline CI/CD, otomasi deployment, serta publikasi ke Google Play Store dan Apple App Store."
+        ],
+        "components": [
+          "Aplikasi Android & iOS",
+          "UI/UX & frontend",
+          "Arsitektur backend",
+          "Integrasi payment gateway",
+          "Pipeline CI/CD",
+          "Publikasi app store"
+        ],
+        "tags": [
+          "Android",
+          "iOS",
+          "Payment Gateway",
+          "CI/CD",
+          "DevOps"
+        ]
+      },
+      "surat-cloud": {
+        "title": "Sistem Pelacakan Surat Cloud",
+        "organization": "Komisi Pemilihan Umum (KPU) Kota Makassar",
+        "role": "IT Support (Magang)",
+        "period": "2024–2025",
+        "summary": "Aplikasi pelacakan surat masuk dan surat keluar yang terintegrasi dengan Google Drive API untuk manajemen dokumen berbasis cloud, ditemani pengelolaan dataset operasional berskala besar.",
+        "context": "Selama magang sebagai IT Support di KPU Kota Makassar, saya membantu menjaga kelancaran alur kerja operasional dan administratif, termasuk memproses dataset berskala besar serta membangun solusi pelacakan korespondensi.",
+        "approach": [
+          "Mengelola dan memproses dataset berskala besar secara akurat untuk mendukung alur kerja operasional dan administratif.",
+          "Merancang dan mengembangkan aplikasi pelacakan surat masuk dan surat keluar.",
+          "Mengintegrasikan aplikasi dengan Google Drive API untuk manajemen dokumen berbasis cloud."
+        ],
+        "components": [
+          "Pelacakan surat masuk & keluar",
+          "Google Drive API",
+          "Manajemen dokumen cloud",
+          "Pengolahan dataset operasional"
+        ],
+        "tags": [
+          "Google Drive API",
+          "Cloud Document",
+          "IT Support",
+          "Web App"
+        ]
+      },
+      "orchestrated-rag": {
+        "title": "Orchestrated RAG Modul Ajar",
+        "organization": "Universitas Muhammadiyah Makassar",
+        "role": "Penelitian Tugas Akhir · S1 Informatika",
+        "period": "Jan–Jul 2025",
+        "summary": "Skripsi S1 Informatika yang merancang sistem multi-agent Orchestrated RAG untuk mengotomatisasi modul ajar digital Kurikulum Merdeka melalui empat strategi retrieval adaptif dan validasi kualitas keluaran.",
+        "context": "Penelitian Januari–Juli 2025 di Laboratorium Informatika ini menggabungkan Simple, Advanced, Graph, dan Adaptive RAG dengan hybrid search semantik–kata kunci, reranking, serta QualityChecker. Sistem menghasilkan modul ajar yang relevan, konsisten, dan adaptif, dengan efektivitas lebih baik dibandingkan strategi single-retrieval pada kualitas konten, ketepatan informasi, dan koherensi struktur materi.",
+        "approach": [
+          "Merancang arsitektur multi-agent (retriever, planner, content agent) dengan orkestrasi iteratif dan QualityChecker.",
+          "Menggabungkan empat strategi retrieval—Simple, Advanced, Graph, dan Adaptive RAG—dengan hybrid search 70% vektor/30% BM25 serta CrossEncoder reranking.",
+          "Mengintegrasikan OpenAI dan Gemini API, embedding SentenceTransformers, MongoDB, vector DB, serta kompresi konteks untuk menyusun komponen CP, ATP, tujuan, kegiatan, dan asesmen.",
+          "Mengevaluasi kualitas modul pada cakupan, konsistensi, dan kesetiaan informasi, lalu membandingkan efektivitasnya terhadap strategi single-retrieval."
+        ],
+        "components": [
+          "Analisis kueri & pemilihan strategi",
+          "Retrieval hybrid multi-strategi",
+          "Reranking & kompresi konteks",
+          "Sintesis multi-agent LLM",
+          "QualityChecker & validasi guru"
+        ],
+        "tags": [
+          "Orchestrated RAG",
+          "Multi-Agent",
+          "LLM",
+          "Kurikulum Merdeka",
+          "Python"
+        ]
+      }
+    }
+  },
+  "projectPage": {
+    "back": "Kembali ke beranda",
+    "caseLabel": "Studi kasus",
+    "overview": "Konteks",
+    "role": "Peran",
+    "organization": "Institusi",
+    "period": "Periode",
+    "approach": "Pendekatan teknis",
+    "components": "Komponen utama",
+    "tags": "Tag",
+    "otherProjects": "Karya lainnya"
+  },
+  "repos": {
+    "index": "02",
+    "title": "Repositori GitHub",
+    "subtitle": "Eksplorasi repositori publik @theaeltra yang diambil langsung dari GitHub API, lengkap dengan pencarian, filter bahasa, dan pengurutan.",
+    "searchLabel": "Cari repositori",
+    "searchPlaceholder": "Cari nama, deskripsi, atau topik…",
+    "allLanguages": "Semua bahasa",
+    "sortLabel": "Urutkan",
+    "sortUpdated": "Baru diperbarui",
+    "sortStars": "Bintang terbanyak",
+    "showForks": "Tampilkan fork & arsip",
+    "hideForks": "Sembunyikan fork & arsip",
+    "empty": "Tidak ada repositori yang cocok dengan filter.",
+    "clearFilters": "Reset filter",
+    "fallbackNotice": "Data GitHub sedang tidak dapat diambil. Menampilkan snapshot terakhir yang tersimpan.",
+    "fallbackLink": "Buka profil GitHub",
+    "profileRepos": "Repositori publik",
+    "profileFollowers": "Pengikut",
+    "profileDominant": "Bahasa dominan",
+    "profileNone": "—",
+    "updatedLabel": "Diperbarui",
+    "starsLabel": "bintang",
+    "forksLabel": "fork",
+    "noDescription": "Belum ada deskripsi repositori.",
+    "visitSite": "Kunjungi situs",
+    "showMore": "Tampilkan lebih banyak (+{count})",
+    "showing": "Menampilkan {shown} dari {total} repositori",
+    "overrides": {
+      "Zetilace-Gallery": {
+        "description": "Proyek antarmuka galeri yang dibangun dengan Slint."
+      },
+      "Zetilace-Sieve": {
+        "description": "Monorepo paket dan modul npm untuk ekosistem Node.js."
+      },
+      "ZetilaceSieve-Documentation": {
+        "description": "Dokumentasi untuk ekosistem Zetilace Sieve."
+      }
+    }
+  },
+  "experience": {
+    "index": "03",
+    "title": "Pengalaman & pendidikan",
+    "subtitle": "Rekam jejak profesional, akademik, dan pendidikan yang disusun secara kronologis.",
+    "workTitle": "Pengalaman kerja",
+    "academicTitle": "Pengalaman akademik",
+    "educationTitle": "Pendidikan",
+    "gpaLabel": "IPK",
+    "productLabel": "Produk Saku Sultan",
+    "openProduct": "Buka Saku Sultan di {store}",
+    "items": {
+      "ideKreatif": {
+        "role": "Fullstack Developer",
+        "org": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "bullets": [
+          "Mengembangkan aplikasi mobile Android dan iOS secara end-to-end, mencakup implementasi UI/UX, frontend, dan integrasi backend.",
+          "Mengintegrasikan API payment gateway untuk mendukung transaksi pengguna yang aman, stabil, dan bervolume tinggi.",
+          "Melakukan pengujian, debugging, dan pemeliharaan berkelanjutan untuk menjaga performa aplikasi tetap optimal.",
+          "Mengelola proses DevOps, termasuk pipeline CI/CD, deployment, serta publikasi ke Google Play Store dan Apple App Store."
+        ],
+        "links": {
+          "ios": "App Store",
+          "android": "Google Play"
+        }
+      },
+      "kpu": {
+        "role": "IT Support (Magang)",
+        "org": "Komisi Pemilihan Umum (KPU) Kota Makassar",
+        "bullets": [
+          "Mengelola dan memproses dataset berskala besar secara akurat untuk mendukung alur kerja operasional dan administratif.",
+          "Merancang dan mengembangkan aplikasi pelacakan surat masuk dan surat keluar yang terintegrasi dengan Google Drive API untuk manajemen dokumen berbasis cloud."
+        ]
+      },
+      "labAssistant": {
+        "role": "Asisten Laboratorium",
+        "org": "Universitas Muhammadiyah Makassar",
+        "context": "Mata Kuliah Jaringan Komputer & Cloud Computing · Mahasiswa semester 4/5",
+        "bullets": [
+          "Memfasilitasi sesi praktikum langsung untuk mata kuliah Jaringan Komputer dan Cloud Computing, membimbing mahasiswa dalam pengalamatan IP, subnetting, VLAN, routing & switching (Cisco/MikroTik), serta troubleshooting jaringan.",
+          "Mengonfigurasi, men-deploy, dan memelihara lingkungan virtualisasi, server berbasis Linux, serta instans laboratorium cloud computing untuk mendukung pembelajaran praktik.",
+          "Merancang topologi jaringan, lingkungan simulasi, dan modul praktikum, serta mengevaluasi konfigurasi teknis dan asesmen praktik mahasiswa.",
+          "Memelihara infrastruktur jaringan laboratorium, perangkat keras, dan sistem operasi untuk memastikan konektivitas, keamanan, dan ketersediaan sistem yang stabil."
+        ]
+      },
+      "education": {
+        "degree": "S1 Teknik Informatika",
+        "org": "Universitas Muhammadiyah Makassar"
+      }
+    }
+  },
+  "thesis": {
+    "index": "04",
+    "title": "Riset: Orchestrated RAG",
+    "originalLabel": "Judul asli",
+    "originalTitle": "Implementasi Orchestrated Retrieval-Augmented Generation (RAG) Berbasis Multi-Strategy untuk Otomatisasi Pembuatan Modul Ajar Digital Kurikulum Merdeka",
+    "subtitle": "Sistem multi-agent Orchestrated RAG yang memadukan Simple, Advanced, Graph, dan Adaptive RAG untuk menyusun modul ajar digital Kurikulum Merdeka secara adaptif dan terukur.",
+    "focusLabel": "Fokus penelitian",
+    "focus": "Skripsi S1 Informatika ini merancang pipeline multi-agent—retriever, planner, dan content agent—yang memilih strategi retrieval secara adaptif, melakukan hybrid search serta reranking kontekstual, lalu memvalidasi keluaran sebelum draf modul ditinjau guru.",
+    "metaLabel": "Profil riset",
+    "meta": [
+      {
+        "label": "Institusi",
+        "value": "S1 Informatika, Fakultas Teknik, Universitas Muhammadiyah Makassar"
+      },
+      {
+        "label": "Periode",
+        "value": "Januari–Juli 2025 · 7 bulan"
+      },
+      {
+        "label": "Laboratorium",
+        "value": "Laboratorium Informatika"
+      },
+      {
+        "label": "Pembimbing",
+        "value": "Muhyiddin A M Hayat, S.Kom., M.T. · Ir. Muhammad Faisal, S.Si., M.T., Ph.D., IPM"
+      },
+      {
+        "label": "Metode",
+        "value": "Analisis kebutuhan → perancangan arsitektur → implementasi LLM & vector DB → evaluasi kualitas keluaran"
+      }
+    ],
+    "stepsLabel": "Tahapan pipeline",
+    "instruction": "Pilih tahap untuk melihat perannya dalam alur penelitian.",
+    "stepOf": "Tahap {current} dari {total}",
+    "steps": [
+      {
+        "title": "Analisis Kueri",
+        "description": "Pengguna memasukkan topik, mata pelajaran, dan kebutuhan modul; orchestrator menganalisis tugas dan menentukan komponen modul yang perlu disusun."
+      },
+      {
+        "title": "Pemilihan Strategi",
+        "description": "Sistem memilih Simple, Advanced, Graph, atau Adaptive RAG. Advanced RAG menjalankan dekomposisi kueri dan multi-query paralel, dengan hybrid search 70% vektor dan 30% BM25."
+      },
+      {
+        "title": "Reranking & Kompresi",
+        "description": "CrossEncoder dan Educational Relevance Scoring mengurutkan dokumen berdasarkan mata pelajaran, topik, dan kelas; ringkasan ekstraktif memampatkan konteks hingga 72,8%."
+      },
+      {
+        "title": "Sintesis Multi-Agent",
+        "description": "Retriever, planner, dan content agent berkolaborasi memakai OpenAI atau Gemini API untuk menyusun CP, ATP, tujuan pembelajaran, kegiatan, dan asesmen."
+      },
+      {
+        "title": "Validasi & Modul Ajar",
+        "description": "QualityChecker menilai coverage, consistency, dan faithfulness dengan loop perbaikan adaptif maksimal 3 iterasi; guru dapat Approve/Revise lalu mengunduh PDF atau Word."
+      }
+    ],
+    "findingLabel": "Temuan utama",
+    "finding": "Orchestrated RAG menghasilkan modul ajar yang relevan, konsisten, dan adaptif—lebih efektif dibandingkan strategi single-retrieval pada kualitas konten, ketepatan informasi, dan koherensi struktur materi.",
+    "stackLabel": "Tech stack penelitian",
+    "stack": [
+      "Python",
+      "OpenAI API",
+      "Gemini API",
+      "SentenceTransformers",
+      "BM25",
+      "CrossEncoder",
+      "MongoDB",
+      "Vector DB",
+      "Adaptive RAG"
+    ],
+    "keywordsLabel": "Kata kunci",
+    "keywords": [
+      "Orchestrated RAG",
+      "Multi-Agent",
+      "Kurikulum Merdeka",
+      "Modul Ajar Digital",
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  "skills": {
+    "index": "05",
+    "title": "Keahlian & sertifikasi",
+    "subtitle": "Matriks kemampuan teknis, perangkat yang dikuasai, dan sertifikasi resmi.",
+    "technical": "Keahlian teknis",
+    "tools": "Perangkat & aplikasi",
+    "soft": "Keahlian nonteknis",
+    "certificationsTitle": "Sertifikasi",
+    "stackTitle": "Stack & fokus",
+    "technicalItems": [
+      "Pengembangan aplikasi mobile & web",
+      "Troubleshooting sistem & jaringan",
+      "Dukungan teknis TI",
+      "Integrasi API",
+      "Perancangan basis data",
+      "Deployment & pemeliharaan",
+      "Analisis kebutuhan sistem",
+      "Optimasi performa aplikasi",
+      "Operasi TI harian"
+    ],
+    "toolsItems": [
+      "Microsoft Office (Word, Excel, PowerPoint)",
+      "Linux",
+      "Figma",
+      "CorelDraw"
+    ],
+    "stackItems": [
+      "TypeScript",
+      "Node.js",
+      "GitHub",
+      "Android",
+      "iOS",
+      "Google Drive API",
+      "Linux",
+      "Figma",
+      "Cisco",
+      "MikroTik",
+      "Red Hat"
+    ],
+    "softItems": [
+      "Adaptabilitas terhadap teknologi baru",
+      "Pemecahan masalah",
+      "Versatilitas multi-peran",
+      "Cepat belajar",
+      "Komunikasi",
+      "Manajemen waktu",
+      "Ketelitian",
+      "Kolaborasi",
+      "Berorientasi solusi praktis"
+    ],
+    "certifications": [
+      "Cisco Certified Network Associate (CCNA)",
+      "MikroTik Certified Network Associate (MTCNA)",
+      "Red Hat System Administration I (RH124)",
+      "NDG Linux Unhatched",
+      "Junior Network Engineer"
+    ]
+  },
+  "contact": {
+    "index": "06",
+    "title": "Mari terhubung",
+    "subtitle": "Terbuka untuk diskusi peran, kolaborasi proyek, atau pertanyaan teknis. Email adalah jalur tercepat untuk menghubungi saya.",
+    "emailLabel": "Email",
+    "copyEmail": "Salin email",
+    "copied": "Tersalin",
+    "copyError": "Gagal menyalin",
+    "whatsapp": "WhatsApp",
+    "phoneLabel": "Telepon / WhatsApp",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "downloadCv": "Unduh CV",
+    "cvFormat": "PDF"
+  },
+  "footer": {
+    "rights": "© {year} Dhia Dhaifullah",
+    "tagline": "Fullstack Developer · IT Support & Network Engineer",
+    "backToTop": "Kembali ke atas"
+  },
+  "error": {
+    "eyebrow": "Terjadi kesalahan",
+    "title": "Halaman gagal dimuat",
+    "description": "Terjadi kendala saat memuat bagian ini. Anda dapat mencoba lagi atau kembali ke beranda.",
+    "retry": "Coba lagi",
+    "home": "Kembali ke beranda"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Halaman tidak ditemukan",
+    "description": "Alamat yang Anda buka tidak tersedia atau sudah dipindahkan.",
+    "home": "Kembali ke beranda"
+  },
+  "command": {
+    "title": "Palet perintah",
+    "placeholder": "Ketik perintah atau cari bagian…",
+    "empty": "Tidak ada perintah yang cocok.",
+    "groups": {
+      "navigate": "Navigasi",
+      "language": "Bahasa",
+      "appearance": "Tampilan",
+      "actions": "Aksi"
+    },
+    "items": {
+      "home": "Beranda",
+      "work": "Karya pilihan",
+      "repos": "Repositori GitHub",
+      "experience": "Pengalaman",
+      "thesis": "Riset Orchestrated RAG",
+      "skills": "Keahlian & sertifikasi",
+      "contact": "Kontak",
+      "theme": "Ganti tema",
+      "themeLight": "Mode terang",
+      "themeDark": "Mode gelap",
+      "copyEmail": "Salin email",
+      "emailCopied": "Email tersalin",
+      "openGithub": "Buka GitHub @theaeltra",
+      "downloadCv": "Unduh CV"
+    },
+    "hintNavigate": "↑↓ pilih",
+    "hintOpen": "↵ buka",
+    "hintClose": "Esc tutup"
+  }
+}

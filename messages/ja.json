@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "title": "Dhia Dhaifullah — フルスタック開発者・ITサポート／ネットワークエンジニア",
+    "titleTemplate": "%s · Dhia Dhaifullah",
+    "description": "マカッサルを拠点とする Dhia Dhaifullah のポートフォリオ。フルスタック開発、ITサポート／ネットワーク、ソフトウェアエンジニアリング、応用AI（RAG）、公開 GitHub リポジトリを紹介します。",
+    "jobTitle": "フルスタック開発者 · ITサポート／ネットワークエンジニア"
+  },
+  "a11y": {
+    "skipToContent": "メインコンテンツへスキップ",
+    "primaryNav": "メインナビゲーション",
+    "footerNav": "フッターナビゲーション",
+    "externalLink": "外部リンクを新しいタブで開きます",
+    "closeDialog": "ダイアログを閉じる"
+  },
+  "locales": {
+    "id": "Bahasa Indonesia",
+    "en": "English",
+    "zh": "中文",
+    "ja": "日本語",
+    "short": {
+      "id": "ID",
+      "en": "EN",
+      "zh": "中文",
+      "ja": "日本語"
+    }
+  },
+  "nav": {
+    "work": "実績",
+    "repos": "リポジトリ",
+    "experience": "経歴",
+    "skills": "スキル",
+    "contact": "連絡先",
+    "themeToLight": "ライトモードに切り替える",
+    "themeToDark": "ダークモードに切り替える",
+    "languageLabel": "言語を選択",
+    "openMenu": "ナビゲーションメニューを開く",
+    "closeMenu": "ナビゲーションメニューを閉じる",
+    "menuTitle": "ナビゲーション",
+    "commandPalette": "コマンドパレットを開く",
+    "commandShortcut": "Ctrl K"
+  },
+  "hero": {
+    "eyebrow": "ポートフォリオ · インドネシア・マカッサル",
+    "headlineTop": "確かなソフトウェアを、",
+    "headlineBottom": "インターフェースからインフラまで。",
+    "summary": "情報工学科を卒業し、フルスタック開発者および IT サポートとして実務経験を積んでいます。モバイル・Web アプリケーション開発からネットワークのトラブルシューティング、日々の IT 運用、応用 AI の実践まで、エンドツーエンドの技術ワークフローに対応できます。",
+    "roles": [
+      "フルスタック開発者",
+      "ITサポート／ネットワークエンジニア",
+      "応用AI愛好家"
+    ],
+    "ctaPrimary": "実績を見る",
+    "ctaSecondary": "履歴書をダウンロード",
+    "ctaTertiary": "お問い合わせ",
+    "rolesLabel": "役割",
+    "metaLocationLabel": "拠点",
+    "metaLocation": "インドネシア・マカッサル",
+    "metaFocusLabel": "分野",
+    "metaFocus": "ソフトウェアエンジニアリング、応用AI、ITインフラ",
+    "metaGithubLabel": "GitHub",
+    "metaGithub": "@theaeltra",
+    "scrollHint": "スクロールして閲覧"
+  },
+  "featured": {
+    "index": "01",
+    "title": "主な実績",
+    "subtitle": "プロダクト開発、業務運用、応用研究をまとめた3つのケーススタディです。",
+    "viewCase": "ケーススタディを読む",
+    "items": {
+      "saku-sultan": {
+        "title": "Saku Sultan Mobile Platform",
+        "organization": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "role": "フルスタック開発者",
+        "period": "2025–2026",
+        "summary": "Android および iOS アプリケーションをエンドツーエンドで開発。UI/UX デザイン、フロントエンド、バックエンド設計から決済ゲートウェイ連携、アプリストア公開までを担当しました。",
+        "context": "Saku Sultan は PT. Ide Kreatif Asia が展開するスタートアップ製品です。モバイルアプリ開発のライフサイクル全体を担当し、取引の信頼性と Google Play Store・Apple App Store への円滑なリリースに注力しました。",
+        "approach": [
+          "UI/UX デザイン、フロントエンド、バックエンド設計を含む Android・iOS アプリケーションをエンドツーエンドで設計・構築しました。",
+          "高負荷のユーザー取引を安定して支えるため、安全な決済ゲートウェイ API を統合しました。",
+          "最適なアプリ性能を保つため、網羅的なテスト、デバッグ、継続的な保守を実施しました。",
+          "CI/CD パイプライン、デプロイ自動化、Google Play Store・Apple App Store への公開など DevOps フローを管理しました。"
+        ],
+        "components": [
+          "Android・iOS アプリ",
+          "UI/UX・フロントエンド",
+          "バックエンド設計",
+          "決済ゲートウェイ連携",
+          "CI/CD パイプライン",
+          "アプリストア公開"
+        ],
+        "tags": [
+          "Android",
+          "iOS",
+          "Payment Gateway",
+          "CI/CD",
+          "DevOps"
+        ]
+      },
+      "surat-cloud": {
+        "title": "クラウド文書追跡システム",
+        "organization": "マカッサル市選挙管理委員会（KPU Kota Makassar）",
+        "role": "ITサポート（インターン）",
+        "period": "2024–2025",
+        "summary": "Google Drive API と連携した受発信文書追跡アプリケーションによるクラウド文書管理と、大規模な業務データセットの処理を担当しました。",
+        "context": "KPU Kota Makassar での IT サポートインターンでは、業務・行政ワークフローの円滑な運用を支え、大規模データセットの処理や文書追跡ソリューションの構築に取り組みました。",
+        "approach": [
+          "業務・行政ワークフローを支えるため、大規模データセットを正確に管理・処理しました。",
+          "受信文書・発信文書の追跡アプリケーションを設計・開発しました。",
+          "クラウド文書管理のため、アプリケーションを Google Drive API と統合しました。"
+        ],
+        "components": [
+          "受発信文書の追跡",
+          "Google Drive API",
+          "クラウド文書管理",
+          "業務データ処理"
+        ],
+        "tags": [
+          "Google Drive API",
+          "Cloud Document",
+          "IT Support",
+          "Web App"
+        ]
+      },
+      "orchestrated-rag": {
+        "title": "Orchestrated RAG によるデジタル教材モジュール",
+        "organization": "Universitas Muhammadiyah Makassar",
+        "role": "卒業研究 · 情報学",
+        "period": "2025 年 1 月〜7 月",
+        "summary": "情報学の卒業研究として、4 つの適応的検索戦略と出力品質検証を備えたマルチエージェント型 Orchestrated RAG システムを設計し、Kurikulum Merdeka のデジタル教材モジュール生成を自動化しました。",
+        "context": "2025 年 1 月から 7 月にかけて情報学研究室で実施した本研究は、Simple・Advanced・Graph・Adaptive RAG を、意味検索とキーワード検索のハイブリッド検索、リランキング、QualityChecker と組み合わせています。関連性・一貫性・適応性を備えた教材モジュールを生成し、内容品質・事実正確性・構造的一貫性において単一検索戦略を上回りました。",
+        "approach": [
+          "retriever・planner・content agent によるマルチエージェント構成を設計し、反復的なオーケストレーションと QualityChecker 検証を実装しました。",
+          "Simple・Advanced・Graph・Adaptive RAG の 4 戦略を、70% ベクトル・30% BM25 のハイブリッド検索および CrossEncoder リランキングと統合しました。",
+          "OpenAI・Gemini API、SentenceTransformers 埋め込み、MongoDB、ベクトル DB、文脈圧縮を組み合わせ、CP・ATP・学習目標・学習活動・評価を生成しました。",
+          "網羅性・一貫性・忠実性の観点からモジュール品質を評価し、単一検索戦略との有効性を比較しました。"
+        ],
+        "components": [
+          "クエリ分析と戦略選択",
+          "マルチ戦略ハイブリッド検索",
+          "リランキングと文脈圧縮",
+          "マルチエージェント LLM 合成",
+          "QualityChecker と教師検証"
+        ],
+        "tags": [
+          "Orchestrated RAG",
+          "Multi-Agent",
+          "LLM",
+          "Kurikulum Merdeka",
+          "Python"
+        ]
+      }
+    }
+  },
+  "projectPage": {
+    "back": "ホームに戻る",
+    "caseLabel": "ケーススタディ",
+    "overview": "背景",
+    "role": "役割",
+    "organization": "所属",
+    "period": "期間",
+    "approach": "技術的アプローチ",
+    "components": "主要コンポーネント",
+    "tags": "タグ",
+    "otherProjects": "その他の実績"
+  },
+  "repos": {
+    "index": "02",
+    "title": "GitHub リポジトリ",
+    "subtitle": "GitHub API から直接取得した @theaeltra の公開リポジトリを、検索・言語フィルター・並び替え付きで紹介します。",
+    "searchLabel": "リポジトリを検索",
+    "searchPlaceholder": "名前、説明、トピックで検索…",
+    "allLanguages": "すべての言語",
+    "sortLabel": "並び替え",
+    "sortUpdated": "更新が新しい順",
+    "sortStars": "スターが多い順",
+    "showForks": "フォーク・アーカイブを表示",
+    "hideForks": "フォーク・アーカイブを非表示",
+    "empty": "条件に一致するリポジトリがありません。",
+    "clearFilters": "フィルターをリセット",
+    "fallbackNotice": "GitHub データを一時的に取得できません。最後に保存されたスナップショットを表示しています。",
+    "fallbackLink": "GitHub プロフィールを開く",
+    "profileRepos": "公開リポジトリ",
+    "profileFollowers": "フォロワー",
+    "profileDominant": "主要言語",
+    "profileNone": "—",
+    "updatedLabel": "更新日",
+    "starsLabel": "スター",
+    "forksLabel": "フォーク",
+    "noDescription": "リポジトリの説明はまだありません。",
+    "visitSite": "サイトを開く",
+    "showMore": "さらに表示（+{count}）",
+    "showing": "{total} 件中 {shown} 件のリポジトリを表示",
+    "overrides": {
+      "Zetilace-Gallery": {
+        "description": "Slint で構築されたギャラリーインターフェースのプロジェクトです。"
+      },
+      "Zetilace-Sieve": {
+        "description": "Node.js エコシステム向けの npm パッケージ・モジュールの monorepo です。"
+      },
+      "ZetilaceSieve-Documentation": {
+        "description": "Zetilace Sieve エコシステムのドキュメントです。"
+      }
+    }
+  },
+  "experience": {
+    "index": "03",
+    "title": "経歴と学歴",
+    "subtitle": "職務経歴、学術活動、学歴を時系列でまとめています。",
+    "workTitle": "職務経歴",
+    "academicTitle": "学術活動",
+    "educationTitle": "学歴",
+    "gpaLabel": "GPA",
+    "productLabel": "Saku Sultan プロダクト",
+    "openProduct": "{store} で Saku Sultan を開く",
+    "items": {
+      "ideKreatif": {
+        "role": "フルスタック開発者",
+        "org": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "bullets": [
+          "Android・iOS 向けモバイルアプリをエンドツーエンドで開発し、UI/UX 実装、フロントエンド、バックエンド連携を担当しました。",
+          "決済 API を統合し、安全・安定かつ高トラフィックなユーザー取引を支えました。",
+          "テスト、デバッグ、継続的な保守を実施し、アプリのパフォーマンスを最適な状態に維持しました。",
+          "CI/CD パイプライン、デプロイ、Google Play Store および Apple App Store への公開など、DevOps プロセスを管理しました。"
+        ],
+        "links": {
+          "ios": "App Store",
+          "android": "Google Play"
+        }
+      },
+      "kpu": {
+        "role": "ITサポート（インターン）",
+        "org": "マカッサル市選挙管理委員会（KPU Kota Makassar）",
+        "bullets": [
+          "業務・行政ワークフローを支えるため、大規模データセットを正確に管理・処理しました。",
+          "Google Drive API と連携した受発信文書追跡アプリケーションを設計・開発し、クラウド文書管理を実現しました。"
+        ]
+      },
+      "labAssistant": {
+        "role": "実験アシスタント",
+        "org": "Universitas Muhammadiyah Makassar",
+        "context": "コンピュータネットワーク・クラウドコンピューティング科目 · 4・5 学期の学生向け",
+        "bullets": [
+          "コンピュータネットワークおよびクラウドコンピューティング演習の実習を担当し、IP アドレス設計、サブネット化、VLAN、ルーティング／スイッチング（Cisco／MikroTik）、ネットワーク障害対応について学生を指導しました。",
+          "仮想化環境、Linux ベースのサーバー、クラウド演習用インスタンスを構築・デプロイ・保守し、実践的な授業を支援しました。",
+          "ネットワークトポロジー、シミュレーション環境、演習モジュールを設計し、学生の技術設定および実技評価を実施しました。",
+          "研究室のネットワーク設備、ハードウェア、オペレーティングシステムを保守し、安定した接続性・セキュリティ・システム可用性を確保しました。"
+        ]
+      },
+      "education": {
+        "degree": "情報工学学士",
+        "org": "Universitas Muhammadiyah Makassar"
+      }
+    }
+  },
+  "thesis": {
+    "index": "04",
+    "title": "研究：Orchestrated RAG",
+    "originalLabel": "原題",
+    "originalTitle": "Implementasi Orchestrated Retrieval-Augmented Generation (RAG) Berbasis Multi-Strategy untuk Otomatisasi Pembuatan Modul Ajar Digital Kurikulum Merdeka",
+    "subtitle": "Simple・Advanced・Graph・Adaptive RAG を組み合わせたマルチエージェント型 Orchestrated RAG により、Kurikulum Merdeka のデジタル教材モジュールを適応的かつ定量的に生成します。",
+    "focusLabel": "研究の焦点",
+    "focus": "本卒業研究では、retriever・planner・content agent からなるマルチエージェントパイプラインを設計し、検索戦略を適応的に選択しながらハイブリッド検索と文脈リランキングを行い、教師による草稿レビュー前に出力品質を検証します。",
+    "metaLabel": "研究プロフィール",
+    "meta": [
+      {
+        "label": "所属",
+        "value": "Universitas Muhammadiyah Makassar 工学部 情報学専攻（学士）"
+      },
+      {
+        "label": "期間",
+        "value": "2025 年 1 月〜7 月・7 か月"
+      },
+      {
+        "label": "研究室",
+        "value": "情報学研究室"
+      },
+      {
+        "label": "指導教員",
+        "value": "Muhyiddin A M Hayat, S.Kom., M.T. · Ir. Muhammad Faisal, S.Si., M.T., Ph.D., IPM"
+      },
+      {
+        "label": "手法",
+        "value": "要件分析 → アーキテクチャ設計 → LLM・ベクトル DB 実装 → 出力品質評価"
+      }
+    ],
+    "stepsLabel": "パイプライン段階",
+    "instruction": "段階を選択して研究フローにおける役割を確認します。",
+    "stepOf": "第 {current} 段階 / 全 {total} 段階",
+    "steps": [
+      {
+        "title": "クエリ分析",
+        "description": "ユーザーがトピック・教科・モジュール要件を入力すると、オーケストレーターがタスクを分析し、生成すべきモジュール構成要素を決定します。"
+      },
+      {
+        "title": "戦略選択",
+        "description": "Simple・Advanced・Graph・Adaptive RAG から最適な戦略を選択します。Advanced RAG はクエリ分解と並列マルチクエリ検索を実行し、70% ベクトル・30% BM25 のハイブリッド検索を採用します。"
+      },
+      {
+        "title": "リランキングと圧縮",
+        "description": "CrossEncoder と Educational Relevance Scoring が教科・トピック・学年に基づいて文書を順位付けし、抽出要約により文脈を最大 72.8% 圧縮します。"
+      },
+      {
+        "title": "マルチエージェント合成",
+        "description": "Retriever・planner・content agent が OpenAI または Gemini API を通じて協働し、学習到達度（CP）・ATP・学習目標・学習活動・評価を構成します。"
+      },
+      {
+        "title": "品質検証とモジュール",
+        "description": "QualityChecker が網羅性・一貫性・忠実性を評価し、最大 3 回の反復で適応的に修正します。教師は Approve/Revise を行い、PDF または Word でダウンロードできます。"
+      }
+    ],
+    "findingLabel": "主な知見",
+    "finding": "Orchestrated RAG は関連性・一貫性・適応性を備えた教材モジュールを生成し、内容品質・事実正確性・構造的一貫性において単一検索戦略を上回りました。",
+    "stackLabel": "研究テックスタック",
+    "stack": [
+      "Python",
+      "OpenAI API",
+      "Gemini API",
+      "SentenceTransformers",
+      "BM25",
+      "CrossEncoder",
+      "MongoDB",
+      "Vector DB",
+      "Adaptive RAG"
+    ],
+    "keywordsLabel": "キーワード",
+    "keywords": [
+      "Orchestrated RAG",
+      "Multi-Agent",
+      "Kurikulum Merdeka",
+      "デジタル教材モジュール",
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  "skills": {
+    "index": "05",
+    "title": "スキルと資格",
+    "subtitle": "技術力、使用ツール、公式資格を一覧でまとめています。",
+    "technical": "技術スキル",
+    "tools": "ソフトウェア・ツール",
+    "soft": "ヒューマンスキル",
+    "certificationsTitle": "資格",
+    "stackTitle": "スタックと専門領域",
+    "technicalItems": [
+      "モバイル・Web アプリケーション開発",
+      "システム・ネットワークのトラブルシューティング",
+      "IT テクニカルサポート",
+      "API 連携",
+      "データベース設計",
+      "デプロイと保守",
+      "システム要件分析",
+      "アプリケーション性能最適化",
+      "日々の IT 運用"
+    ],
+    "toolsItems": [
+      "Microsoft Office (Word, Excel, PowerPoint)",
+      "Linux",
+      "Figma",
+      "CorelDraw"
+    ],
+    "stackItems": [
+      "TypeScript",
+      "Node.js",
+      "GitHub",
+      "Android",
+      "iOS",
+      "Google Drive API",
+      "Linux",
+      "Figma",
+      "Cisco",
+      "MikroTik",
+      "Red Hat"
+    ],
+    "softItems": [
+      "新しい技術への適応力",
+      "問題解決力",
+      "多役割への柔軟性",
+      "学習の速さ",
+      "コミュニケーション",
+      "時間管理",
+      "細部への注意力",
+      "協働",
+      "実践的ソリューション志向"
+    ],
+    "certifications": [
+      "Cisco Certified Network Associate (CCNA)",
+      "MikroTik Certified Network Associate (MTCNA)",
+      "Red Hat System Administration I (RH124)",
+      "NDG Linux Unhatched",
+      "Junior Network Engineer"
+    ]
+  },
+  "contact": {
+    "index": "06",
+    "title": "つながりましょう",
+    "subtitle": "ポジションの相談、プロジェクト協業、技術的な質問を歓迎します。メールでの連絡が最も早い方法です。",
+    "emailLabel": "メール",
+    "copyEmail": "メールをコピー",
+    "copied": "コピーしました",
+    "copyError": "コピーに失敗しました",
+    "whatsapp": "WhatsApp",
+    "phoneLabel": "電話 / WhatsApp",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "downloadCv": "履歴書をダウンロード",
+    "cvFormat": "PDF"
+  },
+  "footer": {
+    "rights": "© {year} Dhia Dhaifullah",
+    "tagline": "フルスタック開発者 · ITサポート／ネットワークエンジニア",
+    "backToTop": "ページ上部へ"
+  },
+  "error": {
+    "eyebrow": "エラーが発生しました",
+    "title": "ページを読み込めませんでした",
+    "description": "この部分の読み込み中に問題が発生しました。再試行するか、ホームページに戻ってください。",
+    "retry": "再試行",
+    "home": "ホームに戻る"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "ページが見つかりません",
+    "description": "お探しのアドレスは存在しないか、移動されました。",
+    "home": "ホームに戻る"
+  },
+  "command": {
+    "title": "コマンドパレット",
+    "placeholder": "コマンドを入力、またはセクションを検索…",
+    "empty": "一致するコマンドがありません。",
+    "groups": {
+      "navigate": "移動",
+      "language": "言語",
+      "appearance": "外観",
+      "actions": "アクション"
+    },
+    "items": {
+      "home": "ホーム",
+      "work": "主な実績",
+      "repos": "GitHub リポジトリ",
+      "experience": "経歴",
+      "thesis": "Orchestrated RAG 研究",
+      "skills": "スキルと資格",
+      "contact": "連絡先",
+      "theme": "テーマを切り替える",
+      "themeLight": "ライトモード",
+      "themeDark": "ダークモード",
+      "copyEmail": "メールをコピー",
+      "emailCopied": "メールをコピーしました",
+      "openGithub": "GitHub @theaeltra を開く",
+      "downloadCv": "履歴書をダウンロード"
+    },
+    "hintNavigate": "↑↓ 選択",
+    "hintOpen": "↵ 開く",
+    "hintClose": "Esc 閉じる"
+  }
+}

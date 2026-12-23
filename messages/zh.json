@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "title": "Dhia Dhaifullah — 全栈开发工程师、IT 支持与网络工程师",
+    "titleTemplate": "%s · Dhia Dhaifullah",
+    "description": "Dhia Dhaifullah 的个人作品集：常驻望加锡的全栈开发工程师与 IT 支持、网络工程师。涵盖软件工程、应用人工智能（RAG）、计算机网络及 GitHub 公开仓库。",
+    "jobTitle": "全栈开发工程师 · IT 支持与网络工程师"
+  },
+  "a11y": {
+    "skipToContent": "跳转到主要内容",
+    "primaryNav": "主导航",
+    "footerNav": "页脚导航",
+    "externalLink": "在新标签页中打开外部链接",
+    "closeDialog": "关闭对话框"
+  },
+  "locales": {
+    "id": "Bahasa Indonesia",
+    "en": "English",
+    "zh": "中文",
+    "ja": "日本語",
+    "short": {
+      "id": "ID",
+      "en": "EN",
+      "zh": "中文",
+      "ja": "日本語"
+    }
+  },
+  "nav": {
+    "work": "作品",
+    "repos": "仓库",
+    "experience": "经历",
+    "skills": "技能",
+    "contact": "联系",
+    "themeToLight": "切换到浅色模式",
+    "themeToDark": "切换到深色模式",
+    "languageLabel": "选择语言",
+    "openMenu": "打开导航菜单",
+    "closeMenu": "关闭导航菜单",
+    "menuTitle": "导航",
+    "commandPalette": "打开命令面板",
+    "commandShortcut": "Ctrl K"
+  },
+  "hero": {
+    "eyebrow": "作品集 · 印度尼西亚望加锡",
+    "headlineTop": "构建严谨可靠的软件，",
+    "headlineBottom": "从界面一直延伸到基础设施。",
+    "summary": "信息工程专业毕业生，拥有全栈开发与 IT 支持实践经验。能够独立处理端到端技术流程——从移动端与 Web 应用开发，到网络故障排查、日常 IT 运维以及应用人工智能实践。",
+    "roles": [
+      "全栈开发工程师",
+      "IT 支持与网络工程师",
+      "应用人工智能爱好者"
+    ],
+    "ctaPrimary": "查看作品",
+    "ctaSecondary": "下载简历",
+    "ctaTertiary": "联系我",
+    "rolesLabel": "角色",
+    "metaLocationLabel": "所在地",
+    "metaLocation": "印度尼西亚望加锡",
+    "metaFocusLabel": "方向",
+    "metaFocus": "软件工程、应用人工智能与 IT 基础设施",
+    "metaGithubLabel": "GitHub",
+    "metaGithub": "@theaeltra",
+    "scrollHint": "向下滚动浏览"
+  },
+  "featured": {
+    "index": "01",
+    "title": "精选作品",
+    "subtitle": "三个案例研究，涵盖产品开发、运营支持与应用研究。",
+    "viewCase": "阅读案例研究",
+    "items": {
+      "saku-sultan": {
+        "title": "Saku Sultan Mobile Platform",
+        "organization": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "role": "全栈开发工程师",
+        "period": "2025–2026",
+        "summary": "端到端开发 Android 与 iOS 应用，涵盖 UI/UX 设计、前端与后端架构，以及支付网关集成和应用商店发布。",
+        "context": "Saku Sultan 是 PT. Ide Kreatif Asia 打造的创业产品。我的工作覆盖移动应用开发的完整周期，重点关注交易可靠性以及向 Google Play Store 与 Apple App Store 的顺利发布。",
+        "approach": [
+          "端到端设计与构建 Android 和 iOS 应用，包括 UI/UX 设计、前端与后端架构。",
+          "集成安全的支付网关 API，稳定支持高并发用户交易。",
+          "开展全面测试、调试与持续维护，保障应用性能达到最佳状态。",
+          "管理 DevOps 流程：CI/CD 流水线、部署自动化，以及向 Google Play Store 与 Apple App Store 发布应用。"
+        ],
+        "components": [
+          "Android 与 iOS 应用",
+          "UI/UX 与前端",
+          "后端架构",
+          "支付网关集成",
+          "CI/CD 流水线",
+          "应用商店发布"
+        ],
+        "tags": [
+          "Android",
+          "iOS",
+          "Payment Gateway",
+          "CI/CD",
+          "DevOps"
+        ]
+      },
+      "surat-cloud": {
+        "title": "云端公文追踪系统",
+        "organization": "望加锡市选举委员会（KPU Kota Makassar）",
+        "role": "IT 支持（实习）",
+        "period": "2024–2025",
+        "summary": "集成 Google Drive API 的收发文追踪应用，实现云端文档管理，同时负责大规模运营数据集的处理。",
+        "context": "在 KPU Kota Makassar 担任 IT 支持实习生期间，我协助保障运营与行政流程顺畅运转，包括处理大规模数据集以及搭建公文追踪解决方案。",
+        "approach": [
+          "准确管理与处理大规模数据集，支持运营与行政工作流程。",
+          "设计并开发收文与发文追踪应用。",
+          "将应用与 Google Drive API 集成，实现云端文档管理。"
+        ],
+        "components": [
+          "收发文追踪",
+          "Google Drive API",
+          "云端文档管理",
+          "运营数据处理"
+        ],
+        "tags": [
+          "Google Drive API",
+          "Cloud Document",
+          "IT Support",
+          "Web App"
+        ]
+      },
+      "orchestrated-rag": {
+        "title": "Orchestrated RAG 数字教学模块",
+        "organization": "Universitas Muhammadiyah Makassar",
+        "role": "本科毕业论文研究 · 信息学",
+        "period": "2025 年 1–7 月",
+        "summary": "一项信息学本科毕业论文，设计多智能体 Orchestrated RAG 系统，通过四种自适应检索策略与输出质量验证，实现 Kurikulum Merdeka 数字教学模块的自动化生成。",
+        "context": "该研究于 2025 年 1–7 月在信息学实验室开展，结合 Simple、Advanced、Graph 与 Adaptive RAG，并采用语义—关键词混合搜索、重排序及 QualityChecker。系统能够生成相关、一致且具适应性的教学模块，在内容质量、事实准确性与结构连贯性方面优于单一检索策略。",
+        "approach": [
+          "设计多智能体架构（retriever、planner、content agent），实现迭代编排与 QualityChecker 质量验证。",
+          "融合四种检索策略——Simple、Advanced、Graph 与 Adaptive RAG——采用 70% 向量 / 30% BM25 混合搜索及 CrossEncoder 重排序。",
+          "集成 OpenAI 与 Gemini API、SentenceTransformers 向量嵌入、MongoDB、向量数据库及上下文压缩，生成 CP、ATP、学习目标、教学活动与评估。",
+          "从覆盖率、一致性与忠实度评估模块质量，并与单一检索策略比较有效性。"
+        ],
+        "components": [
+          "查询分析与策略选择",
+          "多策略混合检索",
+          "重排序与上下文压缩",
+          "多智能体 LLM 合成",
+          "QualityChecker 与教师验证"
+        ],
+        "tags": [
+          "Orchestrated RAG",
+          "Multi-Agent",
+          "LLM",
+          "Kurikulum Merdeka",
+          "Python"
+        ]
+      }
+    }
+  },
+  "projectPage": {
+    "back": "返回首页",
+    "caseLabel": "案例研究",
+    "overview": "背景",
+    "role": "角色",
+    "organization": "机构",
+    "period": "时间",
+    "approach": "技术方案",
+    "components": "核心组件",
+    "tags": "标签",
+    "otherProjects": "其他作品"
+  },
+  "repos": {
+    "index": "02",
+    "title": "GitHub 仓库",
+    "subtitle": "通过 GitHub API 直接获取 @theaeltra 的公开仓库，支持搜索、语言筛选与排序。",
+    "searchLabel": "搜索仓库",
+    "searchPlaceholder": "搜索名称、描述或主题…",
+    "allLanguages": "全部语言",
+    "sortLabel": "排序",
+    "sortUpdated": "最近更新",
+    "sortStars": "星标最多",
+    "showForks": "显示 fork 与归档",
+    "hideForks": "隐藏 fork 与归档",
+    "empty": "没有符合当前筛选条件的仓库。",
+    "clearFilters": "重置筛选",
+    "fallbackNotice": "暂时无法获取 GitHub 数据，当前显示上次保存的快照。",
+    "fallbackLink": "打开 GitHub 主页",
+    "profileRepos": "公开仓库",
+    "profileFollowers": "关注者",
+    "profileDominant": "主要语言",
+    "profileNone": "—",
+    "updatedLabel": "更新于",
+    "starsLabel": "星标",
+    "forksLabel": "fork",
+    "noDescription": "该仓库暂无描述。",
+    "visitSite": "访问网站",
+    "showMore": "显示更多（+{count}）",
+    "showing": "显示 {shown} / {total} 个仓库",
+    "overrides": {
+      "Zetilace-Gallery": {
+        "description": "使用 Slint 构建的图库界面项目。"
+      },
+      "Zetilace-Sieve": {
+        "description": "面向 Node.js 生态的 npm 包与模块 monorepo。"
+      },
+      "ZetilaceSieve-Documentation": {
+        "description": "Zetilace Sieve 生态的文档。"
+      }
+    }
+  },
+  "experience": {
+    "index": "03",
+    "title": "经历与教育",
+    "subtitle": "按时间顺序整理的专业经历、学术经历与教育背景。",
+    "workTitle": "工作经历",
+    "academicTitle": "学术经历",
+    "educationTitle": "教育背景",
+    "gpaLabel": "GPA",
+    "productLabel": "Saku Sultan 产品",
+    "openProduct": "在 {store} 打开 Saku Sultan",
+    "items": {
+      "ideKreatif": {
+        "role": "全栈开发工程师",
+        "org": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "bullets": [
+          "端到端开发 Android 与 iOS 移动应用，涵盖 UI/UX 实现、前端开发及后端集成。",
+          "集成支付 API，支持安全、稳定且高并发的用户交易。",
+          "执行测试、调试与持续维护，确保应用保持最佳性能。",
+          "负责 DevOps 流程，包括 CI/CD 流水线、部署以及应用在 Google Play Store 与 Apple App Store 的上架发布。"
+        ],
+        "links": {
+          "ios": "App Store",
+          "android": "Google Play"
+        }
+      },
+      "kpu": {
+        "role": "IT 支持（实习）",
+        "org": "望加锡市选举委员会（KPU Kota Makassar）",
+        "bullets": [
+          "准确管理与处理大规模数据集，支持运营与行政工作流程。",
+          "设计并开发集成 Google Drive API 的收发文追踪应用，实现云端文档管理。"
+        ]
+      },
+      "labAssistant": {
+        "role": "实验室助教",
+        "org": "Universitas Muhammadiyah Makassar",
+        "context": "计算机网络与云计算课程 · 面向第 4/5 学期学生",
+        "bullets": [
+          "负责计算机网络与云计算课程的上机实验教学，指导学生掌握 IP 地址规划、子网划分、VLAN、路由与交换（Cisco/MikroTik）及网络故障排查。",
+          "配置、部署并维护虚拟化环境、Linux 服务器及云计算实验实例，以支持实践课程教学。",
+          "设计网络拓扑、仿真环境与实验模块，并评估学生的技术配置与实践考核表现。",
+          "维护实验室网络基础设施、硬件及操作系统，确保网络连接稳定、安全及系统高可用。"
+        ]
+      },
+      "education": {
+        "degree": "信息工程学士",
+        "org": "Universitas Muhammadiyah Makassar"
+      }
+    }
+  },
+  "thesis": {
+    "index": "04",
+    "title": "研究：Orchestrated RAG",
+    "originalLabel": "原题",
+    "originalTitle": "Implementasi Orchestrated Retrieval-Augmented Generation (RAG) Berbasis Multi-Strategy untuk Otomatisasi Pembuatan Modul Ajar Digital Kurikulum Merdeka",
+    "subtitle": "结合 Simple、Advanced、Graph 与 Adaptive RAG 的多智能体 Orchestrated RAG 系统，以自适应且可衡量的方式生成 Kurikulum Merdeka 数字教学模块。",
+    "focusLabel": "研究重点",
+    "focus": "本本科毕业论文设计了一套多智能体流水线——retriever、planner 与 content agent——可自适应选择检索策略、执行混合搜索与上下文重排序，并在教师审阅模块草稿前验证输出质量。",
+    "metaLabel": "研究概况",
+    "meta": [
+      {
+        "label": "机构",
+        "value": "Universitas Muhammadiyah Makassar 工程技术学院信息学本科"
+      },
+      {
+        "label": "周期",
+        "value": "2025 年 1–7 月 · 7 个月"
+      },
+      {
+        "label": "实验室",
+        "value": "信息学实验室"
+      },
+      {
+        "label": "指导教师",
+        "value": "Muhyiddin A M Hayat, S.Kom., M.T. · Ir. Muhammad Faisal, S.Si., M.T., Ph.D., IPM"
+      },
+      {
+        "label": "方法",
+        "value": "需求分析 → 架构设计 → LLM 与向量数据库实现 → 输出质量评估"
+      }
+    ],
+    "stepsLabel": "流程阶段",
+    "instruction": "选择阶段以查看其在研究流程中的作用。",
+    "stepOf": "第 {current} 阶段，共 {total} 阶段",
+    "steps": [
+      {
+        "title": "查询分析",
+        "description": "用户输入主题、学科及教学模块需求；编排器分析任务并确定需要生成的模块组件。"
+      },
+      {
+        "title": "策略选择",
+        "description": "系统选择 Simple、Advanced、Graph 或 Adaptive RAG。Advanced RAG 执行查询分解与并行多查询检索，并采用 70% 向量 + 30% BM25 的混合搜索。"
+      },
+      {
+        "title": "重排序与压缩",
+        "description": "CrossEncoder 与 Educational Relevance Scoring 依据学科、主题和年级对文档排序；抽取式摘要可将上下文压缩至最多 72.8%。"
+      },
+      {
+        "title": "多智能体合成",
+        "description": "Retriever、planner 与 content agent 通过 OpenAI 或 Gemini API 协作，生成学习成果（CP）、ATP、学习目标、教学活动与评估设计。"
+      },
+      {
+        "title": "质量验证与模块",
+        "description": "QualityChecker 评估覆盖率、一致性与忠实度，并通过最多 3 次迭代的自适应修正循环优化结果；教师可 Approve/Revise 并下载 PDF 或 Word。"
+      }
+    ],
+    "findingLabel": "主要发现",
+    "finding": "Orchestrated RAG 能生成相关、一致且具适应性的教学模块——在内容质量、事实准确性与结构连贯性方面优于单一检索策略。",
+    "stackLabel": "研究技术栈",
+    "stack": [
+      "Python",
+      "OpenAI API",
+      "Gemini API",
+      "SentenceTransformers",
+      "BM25",
+      "CrossEncoder",
+      "MongoDB",
+      "Vector DB",
+      "Adaptive RAG"
+    ],
+    "keywordsLabel": "关键词",
+    "keywords": [
+      "Orchestrated RAG",
+      "Multi-Agent",
+      "Kurikulum Merdeka",
+      "数字教学模块",
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  "skills": {
+    "index": "05",
+    "title": "技能与认证",
+    "subtitle": "技术能力、软件工具与正式认证一览。",
+    "technical": "技术能力",
+    "tools": "软件与工具",
+    "soft": "软技能",
+    "certificationsTitle": "认证",
+    "stackTitle": "技术栈与方向",
+    "technicalItems": [
+      "移动端与 Web 应用开发",
+      "系统与网络故障排查",
+      "IT 技术支持",
+      "API 集成",
+      "数据库设计",
+      "部署与维护",
+      "系统需求分析",
+      "应用性能优化",
+      "日常 IT 运维"
+    ],
+    "toolsItems": [
+      "Microsoft Office (Word, Excel, PowerPoint)",
+      "Linux",
+      "Figma",
+      "CorelDraw"
+    ],
+    "stackItems": [
+      "TypeScript",
+      "Node.js",
+      "GitHub",
+      "Android",
+      "iOS",
+      "Google Drive API",
+      "Linux",
+      "Figma",
+      "Cisco",
+      "MikroTik",
+      "Red Hat"
+    ],
+    "softItems": [
+      "新技术适应能力",
+      "问题解决能力",
+      "多角色适应力",
+      "快速学习",
+      "沟通能力",
+      "时间管理",
+      "注重细节",
+      "团队协作",
+      "务实的解决方案导向"
+    ],
+    "certifications": [
+      "Cisco Certified Network Associate (CCNA)",
+      "MikroTik Certified Network Associate (MTCNA)",
+      "Red Hat System Administration I (RH124)",
+      "NDG Linux Unhatched",
+      "Junior Network Engineer"
+    ]
+  },
+  "contact": {
+    "index": "06",
+    "title": "保持联系",
+    "subtitle": "欢迎交流工作机会、项目合作或技术问题。电子邮件是联系我最快捷的方式。",
+    "emailLabel": "电子邮件",
+    "copyEmail": "复制邮箱",
+    "copied": "已复制",
+    "copyError": "复制失败",
+    "whatsapp": "WhatsApp",
+    "phoneLabel": "电话 / WhatsApp",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "downloadCv": "下载简历",
+    "cvFormat": "PDF"
+  },
+  "footer": {
+    "rights": "© {year} Dhia Dhaifullah",
+    "tagline": "全栈开发工程师 · IT 支持与网络工程师",
+    "backToTop": "返回顶部"
+  },
+  "error": {
+    "eyebrow": "出现错误",
+    "title": "页面加载失败",
+    "description": "加载此部分时出现问题。您可以重试或返回首页。",
+    "retry": "重试",
+    "home": "返回首页"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "未找到页面",
+    "description": "您访问的地址不存在或已被移动。",
+    "home": "返回首页"
+  },
+  "command": {
+    "title": "命令面板",
+    "placeholder": "输入命令或搜索页面区块…",
+    "empty": "没有匹配的命令。",
+    "groups": {
+      "navigate": "导航",
+      "language": "语言",
+      "appearance": "外观",
+      "actions": "操作"
+    },
+    "items": {
+      "home": "首页",
+      "work": "精选作品",
+      "repos": "GitHub 仓库",
+      "experience": "经历",
+      "thesis": "Orchestrated RAG 研究",
+      "skills": "技能与认证",
+      "contact": "联系",
+      "theme": "切换主题",
+      "themeLight": "浅色模式",
+      "themeDark": "深色模式",
+      "copyEmail": "复制邮箱",
+      "emailCopied": "邮箱已复制",
+      "openGithub": "打开 GitHub @theaeltra",
+      "downloadCv": "下载简历"
+    },
+    "hintNavigate": "↑↓ 选择",
+    "hintOpen": "↵ 打开",
+    "hintClose": "Esc 关闭"
+  }
+}

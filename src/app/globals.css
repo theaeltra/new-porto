@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf9f5;
+  --surface: #f3f0ea;
+  --surface-elevated: #ece8df;
+  --text: #191919;
+  --text-muted: #5c5a55;
+  --accent: #d97757;
+  --accent-text: #b85a3b;
+  --accent-ink: #191919;
+  --border: #e5e0d8;
+  --focus-ring: #d97757;
+  --overlay: rgba(20, 20, 19, 0.42);
+  /* Warna brand asli untuk ikon teknologi (bukan token tema). */
+  --brand-typescript: #3178c6;
+  --brand-node: #5fa04e;
+  --brand-github: #181717;
+  --brand-android: #3ddc84;
+  --brand-apple: #1d1d1f;
+  --brand-linux: #e95420;
+  --brand-cisco: #1ba0d7;
+  --brand-mikrotik: #293239;
+  --brand-redhat: #ee0000;
+  --brand-whatsapp: #25d366;
+  --brand-linkedin: #0a66c2;
+  --brand-microsoft: #217346;
+  --brand-corel: #00a651;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #141413;
+  --surface: #1d1c1a;
+  --surface-elevated: #252320;
+  --text: #faf9f5;
+  --text-muted: #b5b0a6;
+  --accent: #d97757;
+  --accent-text: #e28b6d;
+  --accent-ink: #141413;
+  --border: #2b2926;
+  --focus-ring: #d97757;
+  --overlay: rgba(0, 0, 0, 0.58);
+  --brand-github: #faf9f5;
+  --brand-apple: #faf9f5;
+  --brand-mikrotik: #faf9f5;
+  --brand-redhat: #ff5a5a;
+  --brand-linux: #f6a623;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-ink: var(--text);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-accent-ink: var(--accent-ink);
+  --color-hairline: var(--border);
+  --font-serif: var(--font-editorial), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-ui), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--accent) 28%, transparent);
+    color: var(--text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+html[lang="zh-CN"] {
+  --font-cjk: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html[lang="ja"] {
+  --font-cjk: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+html[lang="zh-CN"] body,
+html[lang="ja"] body {
+  font-family: var(--font-cjk), var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.8;
+}
+
+html[lang="zh-CN"] .leading-relaxed,
+html[lang="ja"] .leading-relaxed {
+  line-height: 1.8;
+}
+
+html[lang="zh-CN"] .font-serif,
+html[lang="ja"] .font-serif {
+  font-family: var(--font-cjk), var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+html[lang="zh-CN"] em,
+html[lang="zh-CN"] i,
+html[lang="ja"] em,
+html[lang="ja"] i {
+  font-style: normal;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  transform: translateY(-200%);
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background-color: var(--surface-elevated);
+  padding: 0.625rem 0.875rem;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text);
+  transition: transform 0.18s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

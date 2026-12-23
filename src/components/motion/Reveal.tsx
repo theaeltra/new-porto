@@ -1,0 +1,25 @@
+"use client";
+
+import { motion } from "framer-motion";
+import type { ReactNode } from "react";
+import { DURATION, EDITORIAL_EASE } from "./constants";
+
+interface RevealProps {
+  children: ReactNode;
+  delay?: number;
+  className?: string;
+}
+
+export function Reveal({ children, delay = 0, className }: RevealProps) {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 14 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: "some" }}
+      transition={{ duration: DURATION.reveal, delay, ease: EDITORIAL_EASE }}
+      className={className}
+    >
+      {children}
+    </motion.div>
+  );
+}

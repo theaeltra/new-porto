@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "title": "Dhia Dhaifullah — Fullstack Developer, IT Support & Network Engineer",
+    "titleTemplate": "%s · Dhia Dhaifullah",
+    "description": "Portfolio of Dhia Dhaifullah, Fullstack Developer and IT Support & Network Engineer based in Makassar. Software engineering, applied AI (RAG), computer networking, and public GitHub repositories.",
+    "jobTitle": "Fullstack Developer · IT Support & Network Engineer"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "primaryNav": "Primary navigation",
+    "footerNav": "Footer navigation",
+    "externalLink": "Opens an external link in a new tab",
+    "closeDialog": "Close dialog"
+  },
+  "locales": {
+    "id": "Bahasa Indonesia",
+    "en": "English",
+    "zh": "中文",
+    "ja": "日本語",
+    "short": {
+      "id": "ID",
+      "en": "EN",
+      "zh": "中文",
+      "ja": "日本語"
+    }
+  },
+  "nav": {
+    "work": "Work",
+    "repos": "Repos",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "themeToLight": "Switch to light mode",
+    "themeToDark": "Switch to dark mode",
+    "languageLabel": "Choose language",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "menuTitle": "Navigation",
+    "commandPalette": "Open command palette",
+    "commandShortcut": "Ctrl K"
+  },
+  "hero": {
+    "eyebrow": "Portfolio · Makassar, Indonesia",
+    "headlineTop": "Building measured software,",
+    "headlineBottom": "from interface to infrastructure.",
+    "summary": "Informatics Engineering graduate with hands-on experience as a Fullstack Developer and IT Support specialist. Comfortable managing end-to-end technical workflows—from mobile and web application development to network troubleshooting, daily IT operations, and applied AI.",
+    "roles": [
+      "Fullstack Developer",
+      "IT Support & Network Engineer",
+      "Applied AI Enthusiast"
+    ],
+    "ctaPrimary": "View work",
+    "ctaSecondary": "Download CV",
+    "ctaTertiary": "Get in touch",
+    "rolesLabel": "Roles",
+    "metaLocationLabel": "Location",
+    "metaLocation": "Makassar, Indonesia",
+    "metaFocusLabel": "Focus",
+    "metaFocus": "Software engineering, applied AI, and IT infrastructure",
+    "metaGithubLabel": "GitHub",
+    "metaGithub": "@theaeltra",
+    "scrollHint": "Scroll to explore"
+  },
+  "featured": {
+    "index": "01",
+    "title": "Selected work",
+    "subtitle": "Three case studies spanning product work, operations, and applied research.",
+    "viewCase": "Read case study",
+    "items": {
+      "saku-sultan": {
+        "title": "Saku Sultan Mobile Platform",
+        "organization": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "role": "Fullstack Developer",
+        "period": "2025–2026",
+        "summary": "End-to-end Android and iOS application development, covering UI/UX design, frontend, and backend architecture through payment gateway integration and app store releases.",
+        "context": "Saku Sultan is developed by PT. Ide Kreatif Asia as a startup product. My role covered the full mobile development lifecycle, with attention to transaction reliability and smooth releases to Google Play Store and Apple App Store.",
+        "approach": [
+          "Designed and built the Android and iOS applications end-to-end, including UI/UX design, frontend, and backend architecture.",
+          "Integrated a secure payment gateway API to support high-volume user transactions reliably.",
+          "Carried out thorough testing, debugging, and continuous maintenance for optimal application performance.",
+          "Managed the DevOps workflow: CI/CD pipelines, deployment automation, and publication to Google Play Store and Apple App Store."
+        ],
+        "components": [
+          "Android & iOS applications",
+          "UI/UX & frontend",
+          "Backend architecture",
+          "Payment gateway integration",
+          "CI/CD pipeline",
+          "App store publishing"
+        ],
+        "tags": [
+          "Android",
+          "iOS",
+          "Payment Gateway",
+          "CI/CD",
+          "DevOps"
+        ]
+      },
+      "surat-cloud": {
+        "title": "Cloud Correspondence Tracking System",
+        "organization": "Komisi Pemilihan Umum (KPU) Kota Makassar",
+        "role": "IT Support (Intern)",
+        "period": "2024–2025",
+        "summary": "An incoming and outgoing mail tracking application integrated with Google Drive API for cloud-based document management, alongside large-scale operational dataset processing.",
+        "context": "During my IT Support internship at KPU Kota Makassar, I helped keep operational and administrative workflows running smoothly, including processing large-scale datasets and building a correspondence tracking solution.",
+        "approach": [
+          "Managed and processed large-scale datasets accurately to support operational and administrative workflows.",
+          "Designed and developed the incoming and outgoing mail tracking application.",
+          "Integrated the application with Google Drive API for cloud-based document management."
+        ],
+        "components": [
+          "Incoming & outgoing mail tracking",
+          "Google Drive API",
+          "Cloud document management",
+          "Operational dataset processing"
+        ],
+        "tags": [
+          "Google Drive API",
+          "Cloud Document",
+          "IT Support",
+          "Web App"
+        ]
+      },
+      "orchestrated-rag": {
+        "title": "Orchestrated RAG for Digital Teaching Modules",
+        "organization": "Universitas Muhammadiyah Makassar",
+        "role": "Undergraduate Thesis Research · Informatics",
+        "period": "Jan–Jul 2025",
+        "summary": "An undergraduate Informatics thesis designing a multi-agent Orchestrated RAG system to automate Kurikulum Merdeka digital teaching modules through four adaptive retrieval strategies and output quality validation.",
+        "context": "Conducted from January to July 2025 at the Informatics Laboratory, this research combines Simple, Advanced, Graph, and Adaptive RAG with hybrid semantic–keyword search, reranking, and a QualityChecker. The system produces relevant, consistent, and adaptive teaching modules, outperforming single-retrieval strategies in content quality, factual accuracy, and structural coherence.",
+        "approach": [
+          "Designed a multi-agent architecture (retriever, planner, content agent) with iterative orchestration and QualityChecker validation.",
+          "Combined four retrieval strategies—Simple, Advanced, Graph, and Adaptive RAG—with 70% vector/30% BM25 hybrid search and CrossEncoder reranking.",
+          "Integrated OpenAI and Gemini APIs, SentenceTransformers embeddings, MongoDB, vector DB, and context compression to generate CP, ATP, objectives, activities, and assessments.",
+          "Evaluated module quality across coverage, consistency, and faithfulness, comparing effectiveness against single-retrieval strategies."
+        ],
+        "components": [
+          "Query analysis & strategy selection",
+          "Multi-strategy hybrid retrieval",
+          "Reranking & context compression",
+          "Multi-agent LLM synthesis",
+          "QualityChecker & teacher validation"
+        ],
+        "tags": [
+          "Orchestrated RAG",
+          "Multi-Agent",
+          "LLM",
+          "Kurikulum Merdeka",
+          "Python"
+        ]
+      }
+    }
+  },
+  "projectPage": {
+    "back": "Back to home",
+    "caseLabel": "Case study",
+    "overview": "Context",
+    "role": "Role",
+    "organization": "Organization",
+    "period": "Period",
+    "approach": "Technical approach",
+    "components": "Key components",
+    "tags": "Tags",
+    "otherProjects": "More work"
+  },
+  "repos": {
+    "index": "02",
+    "title": "GitHub Repositories",
+    "subtitle": "Explore public repositories from @theaeltra fetched directly from the GitHub API, with search, language filters, and sorting.",
+    "searchLabel": "Search repositories",
+    "searchPlaceholder": "Search name, description, or topics…",
+    "allLanguages": "All languages",
+    "sortLabel": "Sort",
+    "sortUpdated": "Recently updated",
+    "sortStars": "Most stars",
+    "showForks": "Show forks & archived",
+    "hideForks": "Hide forks & archived",
+    "empty": "No repositories match the current filters.",
+    "clearFilters": "Reset filters",
+    "fallbackNotice": "GitHub data is temporarily unavailable. Showing the last saved snapshot.",
+    "fallbackLink": "Open GitHub profile",
+    "profileRepos": "Public repositories",
+    "profileFollowers": "Followers",
+    "profileDominant": "Dominant language",
+    "profileNone": "—",
+    "updatedLabel": "Updated",
+    "starsLabel": "stars",
+    "forksLabel": "forks",
+    "noDescription": "No repository description yet.",
+    "visitSite": "Visit site",
+    "showMore": "Show more (+{count})",
+    "showing": "Showing {shown} of {total} repositories",
+    "overrides": {
+      "Zetilace-Gallery": {
+        "description": "A gallery interface project built with Slint."
+      },
+      "Zetilace-Sieve": {
+        "description": "A monorepo of npm packages and modules for the Node.js ecosystem."
+      },
+      "ZetilaceSieve-Documentation": {
+        "description": "Documentation for the Zetilace Sieve ecosystem."
+      }
+    }
+  },
+  "experience": {
+    "index": "03",
+    "title": "Experience & education",
+    "subtitle": "A chronological record of professional, academic, and educational experience.",
+    "workTitle": "Work experience",
+    "academicTitle": "Academic experience",
+    "educationTitle": "Education",
+    "gpaLabel": "GPA",
+    "productLabel": "Saku Sultan product",
+    "openProduct": "Open Saku Sultan on {store}",
+    "items": {
+      "ideKreatif": {
+        "role": "Fullstack Developer",
+        "org": "PT. Ide Kreatif Asia (Saku Sultan Startup)",
+        "bullets": [
+          "Developed end-to-end Android and iOS mobile applications, covering UI/UX implementation, frontend, and backend integration.",
+          "Integrated payment APIs to support secure, stable, and high-volume user transactions.",
+          "Executed testing, debugging, and ongoing maintenance to sustain optimal application performance.",
+          "Managed DevOps processes, including CI/CD pipelines, deployment, and publishing to the Google Play Store and Apple App Store."
+        ],
+        "links": {
+          "ios": "App Store",
+          "android": "Google Play"
+        }
+      },
+      "kpu": {
+        "role": "IT Support (Intern)",
+        "org": "Komisi Pemilihan Umum (KPU) Kota Makassar",
+        "bullets": [
+          "Managed and processed large-scale datasets accurately to support operational and administrative workflows.",
+          "Designed and developed an incoming and outgoing mail tracking application integrated with Google Drive API for cloud-based document management."
+        ]
+      },
+      "labAssistant": {
+        "role": "Laboratory Assistant",
+        "org": "Universitas Muhammadiyah Makassar",
+        "context": "Computer Networks & Cloud Computing Courses · 4th/5th semester students",
+        "bullets": [
+          "Facilitated hands-on lab sessions for Computer Networks and Cloud Computing courses, mentoring students on IP addressing, subnetting, VLANs, routing & switching (Cisco/MikroTik), and network troubleshooting.",
+          "Configured, deployed, and maintained virtualized environments, Linux-based servers, and cloud computing lab instances to support practical coursework.",
+          "Designed network topologies, simulation environments, and lab modules, as well as evaluated students' technical configurations and practical assessments.",
+          "Maintained laboratory network infrastructure, hardware, and operating systems to ensure stable connectivity, security, and system availability."
+        ]
+      },
+      "education": {
+        "degree": "Bachelor of Informatics Engineering",
+        "org": "Universitas Muhammadiyah Makassar"
+      }
+    }
+  },
+  "thesis": {
+    "index": "04",
+    "title": "Research: Orchestrated RAG",
+    "originalLabel": "Original title",
+    "originalTitle": "Implementasi Orchestrated Retrieval-Augmented Generation (RAG) Berbasis Multi-Strategy untuk Otomatisasi Pembuatan Modul Ajar Digital Kurikulum Merdeka",
+    "subtitle": "A multi-agent Orchestrated RAG system combining Simple, Advanced, Graph, and Adaptive RAG to generate Kurikulum Merdeka digital teaching modules adaptively and measurably.",
+    "focusLabel": "Research focus",
+    "focus": "This undergraduate thesis designs a multi-agent pipeline—retriever, planner, and content agents—that selects retrieval strategies adaptively, performs hybrid search and contextual reranking, and validates outputs before teachers review the module draft.",
+    "metaLabel": "Research profile",
+    "meta": [
+      {
+        "label": "Institution",
+        "value": "Informatics S1, Faculty of Engineering, Universitas Muhammadiyah Makassar"
+      },
+      {
+        "label": "Period",
+        "value": "January–July 2025 · 7 months"
+      },
+      {
+        "label": "Laboratory",
+        "value": "Informatics Laboratory"
+      },
+      {
+        "label": "Supervisors",
+        "value": "Muhyiddin A M Hayat, S.Kom., M.T. · Ir. Muhammad Faisal, S.Si., M.T., Ph.D., IPM"
+      },
+      {
+        "label": "Method",
+        "value": "Requirements analysis → architecture design → LLM & vector DB implementation → output quality evaluation"
+      }
+    ],
+    "stepsLabel": "Pipeline stages",
+    "instruction": "Select a stage to see its role in the research workflow.",
+    "stepOf": "Stage {current} of {total}",
+    "steps": [
+      {
+        "title": "Query Analysis",
+        "description": "The user enters a topic, subject, and module requirements; the orchestrator analyzes the task and determines which module components need to be generated."
+      },
+      {
+        "title": "Strategy Selection",
+        "description": "The system selects Simple, Advanced, Graph, or Adaptive RAG. Advanced RAG performs query decomposition and parallel multi-query retrieval with hybrid search at 70% vector and 30% BM25."
+      },
+      {
+        "title": "Reranking & Compression",
+        "description": "CrossEncoder and Educational Relevance Scoring rank documents by subject, topic, and grade; extractive summarization compresses context by up to 72.8%."
+      },
+      {
+        "title": "Multi-Agent Synthesis",
+        "description": "Retriever, planner, and content agents collaborate through OpenAI or Gemini API to compose learning outcomes (CP), ATP, objectives, activities, and assessments."
+      },
+      {
+        "title": "Validation & Module",
+        "description": "QualityChecker evaluates coverage, consistency, and faithfulness with an adaptive refinement loop of up to 3 iterations; teachers can Approve/Revise and download PDF or Word."
+      }
+    ],
+    "findingLabel": "Key finding",
+    "finding": "Orchestrated RAG produces relevant, consistent, and adaptive teaching modules—outperforming single-retrieval strategies in content quality, factual accuracy, and structural coherence.",
+    "stackLabel": "Research tech stack",
+    "stack": [
+      "Python",
+      "OpenAI API",
+      "Gemini API",
+      "SentenceTransformers",
+      "BM25",
+      "CrossEncoder",
+      "MongoDB",
+      "Vector DB",
+      "Adaptive RAG"
+    ],
+    "keywordsLabel": "Keywords",
+    "keywords": [
+      "Orchestrated RAG",
+      "Multi-Agent",
+      "Kurikulum Merdeka",
+      "Digital Teaching Module",
+      "Retrieval-Augmented Generation"
+    ]
+  },
+  "skills": {
+    "index": "05",
+    "title": "Skills & certifications",
+    "subtitle": "A matrix of technical capabilities, software proficiency, and formal certifications.",
+    "technical": "Technical skills",
+    "tools": "Software & tools",
+    "soft": "Soft skills",
+    "certificationsTitle": "Certifications",
+    "stackTitle": "Stack & focus",
+    "technicalItems": [
+      "Mobile & web application development",
+      "System & network troubleshooting",
+      "IT technical support",
+      "API integration",
+      "Database design",
+      "Deployment & maintenance",
+      "System requirements analysis",
+      "Application performance optimization",
+      "Daily IT operations"
+    ],
+    "toolsItems": [
+      "Microsoft Office (Word, Excel, PowerPoint)",
+      "Linux",
+      "Figma",
+      "CorelDraw"
+    ],
+    "stackItems": [
+      "TypeScript",
+      "Node.js",
+      "GitHub",
+      "Android",
+      "iOS",
+      "Google Drive API",
+      "Linux",
+      "Figma",
+      "Cisco",
+      "MikroTik",
+      "Red Hat"
+    ],
+    "softItems": [
+      "Adaptability to new technologies",
+      "Problem solving",
+      "Multi-role versatility",
+      "Fast learner",
+      "Communication",
+      "Time management",
+      "Attention to detail",
+      "Collaboration",
+      "Practical solution-oriented"
+    ],
+    "certifications": [
+      "Cisco Certified Network Associate (CCNA)",
+      "MikroTik Certified Network Associate (MTCNA)",
+      "Red Hat System Administration I (RH124)",
+      "NDG Linux Unhatched",
+      "Junior Network Engineer"
+    ]
+  },
+  "contact": {
+    "index": "06",
+    "title": "Let's connect",
+    "subtitle": "Open to conversations about roles, project collaboration, or technical questions. Email is the fastest way to reach me.",
+    "emailLabel": "Email",
+    "copyEmail": "Copy email",
+    "copied": "Copied",
+    "copyError": "Copy failed",
+    "whatsapp": "WhatsApp",
+    "phoneLabel": "Phone / WhatsApp",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "downloadCv": "Download CV",
+    "cvFormat": "PDF"
+  },
+  "footer": {
+    "rights": "© {year} Dhia Dhaifullah",
+    "tagline": "Fullstack Developer · IT Support & Network Engineer",
+    "backToTop": "Back to top"
+  },
+  "error": {
+    "eyebrow": "Something went wrong",
+    "title": "This page failed to load",
+    "description": "Something went wrong while loading this section. You can try again or return to the home page.",
+    "retry": "Try again",
+    "home": "Back to home"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Page not found",
+    "description": "The address you opened is unavailable or has been moved.",
+    "home": "Back to home"
+  },
+  "command": {
+    "title": "Command palette",
+    "placeholder": "Type a command or search sections…",
+    "empty": "No matching commands.",
+    "groups": {
+      "navigate": "Navigate",
+      "language": "Language",
+      "appearance": "Appearance",
+      "actions": "Actions"
+    },
+    "items": {
+      "home": "Home",
+      "work": "Selected work",
+      "repos": "GitHub repositories",
+      "experience": "Experience",
+      "thesis": "Orchestrated RAG research",
+      "skills": "Skills & certifications",
+      "contact": "Contact",
+      "theme": "Toggle theme",
+      "themeLight": "Light mode",
+      "themeDark": "Dark mode",
+      "copyEmail": "Copy email",
+      "emailCopied": "Email copied",
+      "openGithub": "Open GitHub @theaeltra",
+      "downloadCv": "Download CV"
+    },
+    "hintNavigate": "↑↓ navigate",
+    "hintOpen": "↵ open",
+    "hintClose": "Esc close"
+  }
+}
